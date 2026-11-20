@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Personal & Professional Roadmap | version 5.2.0 | built 2026-11-20 -->
+<meta charset="utf-8">
+<meta name="version" content="5.2.0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Personal &amp; Professional Roadmap</title>
+<style>
+:root{--bg:#eef7f6;--card:#fff;--text:#0f2a2c;--muted:#4f696b;--line:#d3e5e4;--accent:#0b7a7c;--accent2:#e8751a;--good:#12915a;--bad:#c23b3b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081718;--card:#0f2527;--text:#e6f4f3;--muted:#8fb3b3;--line:#1d3f41;--accent:#36c5c0;--accent2:#ffa24d;--good:#3ddc97;--bad:#ff7a7a}}
+:root[data-theme="dark"]{--bg:#081718;--card:#0f2527;--text:#e6f4f3;--muted:#8fb3b3;--line:#1d3f41;--accent:#36c5c0;--accent2:#ffa24d;--good:#3ddc97;--bad:#ff7a7a}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 18px 60px}
+header h1{font-size:clamp(1.7rem,4vw,2.5rem);margin:0 0 6px;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{margin:0;color:var(--muted)}
+h2{font-size:1.25rem;margin:38px 0 12px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 4px;font-size:1rem}
+.card p{margin:0 0 10px;color:var(--muted);font-size:.9rem}
+a.btn{display:inline-block;padding:6px 12px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-size:.85rem;margin:3px 6px 0 0}
+a.btn:hover{background:var(--accent);color:var(--bg)}
+.flow{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));counter-reset:s}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 14px 14px}
+.step:before{counter-increment:s;content:counter(s);display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--accent);color:var(--bg);align-items:center;justify-content:center;font-size:.8rem;font-weight:700;margin-bottom:6px}
+.step b{display:block}
+.step span{color:var(--muted);font-size:.85rem}
+.chips span{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:2px 8px;margin:6px 4px 0 0;font-size:.78rem}
+.stat{text-align:left}
+.stat .n{font-size:2rem;font-weight:700}
+.stat .d{font-size:.85rem;color:var(--muted)}
+.up{color:var(--good)}.flat{color:var(--muted)}
+.cols{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.col h3{margin:0 0 10px;font-size:1rem}
+label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer;font-size:.92rem}
+input[type=checkbox]{margin-top:4px;accent-color:var(--accent)}
+input:checked+span{text-decoration:line-through;color:var(--muted)}
+
+html{scroll-behavior:smooth}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:20}
+section{scroll-margin-top:calc(60px + env(safe-area-inset-top,0px))}
+.sec-h{display:flex;align-items:center;gap:10px;margin:44px 0 6px;padding-top:6px;border-top:2px solid var(--line)}
+.sec-h h2{margin:0;font-size:1.6rem}
+.sub{margin:30px 0 10px;font-size:1.2rem}
+.sub small{color:var(--muted);font-weight:400;font-size:.8rem;display:block}
+.tag{display:inline-block;border-radius:6px;padding:1px 8px;font-size:.72rem;font-weight:600;margin:0 4px 6px 0;border:1px solid var(--line);color:var(--muted)}
+.tag.hi{color:var(--good);border-color:var(--good)}.tag.mid{color:var(--accent);border-color:var(--accent)}.tag.low{color:var(--muted)}
+.tag.warn{color:var(--bad);border-color:var(--bad)}
+.news{border-left:3px solid var(--accent2);padding-left:10px;margin:10px 0;font-size:.9rem}
+.news small{display:block;color:var(--muted)}
+.ev{display:flex;flex-direction:column;gap:6px}
+.when{font-weight:700;color:var(--accent)}
+ul.tight{margin:6px 0 10px;padding-left:18px;font-size:.9rem}
+ul.tight li{margin:4px 0}
+.diagram{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;margin:12px 0}
+.diagram svg{display:block;width:100%;max-width:440px;margin:0 auto;height:auto}
+.diagram text{fill:var(--text);font-family:inherit}
+.bk{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+@media (min-width:640px){.ev{flex-direction:row;align-items:center;justify-content:space-between}}
+.note{color:var(--muted);font-size:.8rem;margin-top:30px}
+
+.hero{padding:22px 0 14px}
+.hero h1{font-size:clamp(1.6rem,5vw,2.4rem);margin:0 0 4px;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin:0;color:var(--muted)}
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:19;background:var(--card);border-bottom:1px solid var(--line);margin:0 -18px;padding:8px 18px 0}
+.main{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+@media (max-width:520px){.main a{padding:11px 4px;font-size:.84rem}}
+.main a{text-align:center;padding:11px 8px;border-radius:12px;border:1px solid var(--line);font-weight:700;color:var(--text);text-decoration:none}
+.main a.on{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.subnav{display:none;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.subnav::-webkit-scrollbar{display:none}
+.subnav.on{display:flex}
+.subnav a{flex:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line);color:var(--muted);text-decoration:none;font-size:.88rem;white-space:nowrap}
+.subnav a.on{border-color:var(--accent);color:var(--accent);background:var(--bg);font-weight:700}
+.panel{display:none}.panel.on{display:block}
+.ph{font-size:1.45rem;margin:22px 0 14px}
+.ph small{display:block;color:var(--muted);font-weight:400;font-size:.85rem;margin-top:3px}
+.pager{display:flex;justify-content:space-between;gap:8px;margin-top:30px}
+.pager a{padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);text-decoration:none;font-size:.9rem}
+.pager a:only-child{margin-left:auto}
+
+.who{display:flex;gap:12px;align-items:center;margin-bottom:8px}.who h3{margin:0 0 4px}
+.av{width:56px;height:56px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.book{display:flex;gap:14px;align-items:center}.book .info h3{margin:0 0 2px}.book .info p{margin:0 0 6px}
+.cover{width:98px;flex:none;border-radius:6px;box-shadow:0 4px 12px #0003}
+.layout{display:block}
+.gta{display:none;margin:16px 0 0}
+body[data-main=gaming] .gta{display:block}
+.gta summary{cursor:pointer;font-weight:700;list-style:none}
+.gta summary::-webkit-details-marker{display:none}
+.gta .cd{margin:8px 0 2px;font-size:.88rem;color:var(--muted)}
+.gta .item{border-top:1px solid var(--line);padding:10px 0;font-size:.88rem}
+.gta .item p{margin:4px 0 0;color:var(--muted)}
+.gta .item b{display:block}
+@media (min-width:900px){body[data-main=gaming] .layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:22px;align-items:start}.gta{position:sticky;top:140px;margin-top:22px}}
+
+/* Health */
+[hidden]{display:none!important}
+.wt-stats{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin-bottom:14px}
+.wt-stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.wt-stat b{display:block;font-size:1.5rem}.wt-stat span{color:var(--muted);font-size:.8rem}
+.wt-tabs{display:flex;gap:6px;margin-bottom:12px}
+.wt-tab,.wt-chip{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:7px 14px;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}
+.wt-chip{padding:4px 12px;font-weight:600;font-size:.84rem;color:var(--text)}
+.wt-tab[aria-selected=true],.wt-chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.wt-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.wt-box{position:relative;height:340px}
+.wt-opts{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:.85rem;margin-top:10px}
+.wt-opts label{padding:0;align-items:center}
+.wt-scroll{overflow-x:auto;margin-top:14px}
+.wt-table{border-collapse:collapse;width:100%;font-size:.85rem}
+.wt-table th,.wt-table td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.wt-table th:first-child,.wt-table td:first-child{text-align:left}
+.wt-table th{color:var(--muted)}
+.wt-dn{color:var(--good)}.wt-up{color:var(--bad)}
+.ch-card{margin-bottom:14px}
+.ch-head h3{margin:0;font-size:1.05rem}
+.ch-head p{margin:2px 0 0;color:var(--muted);font-size:.88rem}
+.ch-stats{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));margin:12px 0}
+.ch-stats div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.ch-stats b{display:block;font-size:1.15rem}.ch-stats span{font-size:.75rem;color:var(--muted)}
+.ch-bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:12px}
+.ch-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.ch-grid{display:grid;grid-template-columns:repeat(15,1fr);gap:4px}
+@media (max-width:560px){.ch-grid{grid-template-columns:repeat(10,1fr)}}
+.ch-day{aspect-ratio:1;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-size:.7rem;cursor:pointer;padding:0;min-width:0}
+.ch-day.done{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:700}
+.ch-day.missed{border-color:var(--bad);color:var(--bad)}
+.ch-day.today{outline:2px solid var(--accent2);outline-offset:1px}
+.ch-day:disabled{opacity:.4;cursor:default}
+.ch-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.ch-btn{border:1px solid var(--accent);background:var(--card);color:var(--accent);border-radius:999px;padding:7px 14px;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
+.ch-btn.pri{background:var(--accent);color:var(--bg)}
+.ch-actions label{padding:0;align-items:center;color:var(--muted);font-size:.85rem}
+.ch-actions input[type=date]{font:inherit;font-size:.85rem;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 8px}
+.ch-msg{color:var(--muted);font-size:.88rem;margin:10px 0 0}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Health facts + workout */
+body[data-main=health] .layout{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:start}
+.hfacts{display:none;order:2;margin:22px 0 0}
+body[data-main=health] .hfacts{display:block}
+@media (min-width:900px){body[data-main=health] .layout{grid-template-columns:minmax(0,1fr) 300px}.hfacts{position:sticky;top:140px}}
+.hfacts h3{margin:0 0 6px;font-size:1rem}
+.hf-item{border-top:1px solid var(--line);padding:10px 0;font-size:.88rem}
+.hf-item b{display:block}.hf-item p{margin:4px 0 0;color:var(--muted)}
+.hf-note{color:var(--muted);font-size:.75rem;margin:6px 0 0}
+.wk-insights{margin-top:14px}
+.wk-insights h3{margin:0 0 6px;font-size:1.05rem}
+
+/* YouTube plugin */
+.yt-card{margin-bottom:14px}
+.yt-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.yt-head h3{margin:0;font-size:1.05rem}
+.yt-head p{margin:2px 0 0;color:var(--muted);font-size:.85rem}
+.yt-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.yt-btn{border:1px solid var(--accent);background:var(--card);color:var(--accent);border-radius:999px;padding:7px 14px;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
+.yt-btn.pri{background:var(--accent);color:var(--bg)}
+.yt-btn:disabled{opacity:.55;cursor:default}
+.yt-spin{display:inline-block;animation:ytspin .8s linear infinite}
+@keyframes ytspin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.yt-spin{animation:none}}
+.yt-msg{margin:10px 0 0;font-size:.88rem;color:var(--muted)}
+.yt-msg.err{color:var(--bad)}
+.yt-ch{display:flex;gap:12px;align-items:center;margin:14px 0 4px}
+.yt-ch img{width:52px;height:52px;border-radius:50%;flex:none;border:1px solid var(--line);background:var(--bg)}
+.yt-ch b{display:block;font-size:1.05rem}.yt-ch span{color:var(--muted);font-size:.82rem}
+.yt-cfg{margin-top:12px;display:grid;gap:10px}
+.yt-cfg label{display:block;padding:0;cursor:default;font-size:.82rem;color:var(--muted)}
+.yt-cfg input[type=text],.yt-cfg input[type=password]{display:block;width:100%;margin-top:4px;font:inherit;font-size:.9rem;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.yt-warn{font-size:.78rem;color:var(--muted);margin:0}
+.yt-ins{margin:14px 0 0;padding-left:18px;font-size:.9rem}.yt-ins li{margin:4px 0}
+.yt-sec{margin:16px 0 6px;font-size:.95rem}
+.yt-vid{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:.85rem}
+.yt-vid img{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--bg)}
+.yt-vid a{color:var(--text);font-weight:600;text-decoration:none;display:block;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.yt-vid a:hover{color:var(--accent)}
+.yt-vid small{color:var(--muted);display:block;margin-top:2px}
+.yt-bar{height:5px;border-radius:99px;background:var(--line);margin-top:5px;overflow:hidden}.yt-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero"><h1>Personal &amp; Professional Roadmap</h1><p>Comrade Monk gaming channel, AI governance learning and health goals, in one place. <span class="tag mid">v5.2.0</span></p></header>
+<nav class="top" aria-label="Sections">
+<div class="main"><a data-m="gaming" href="#gaming-roadmap">🎮 Gaming</a><a data-m="ai" href="#ai-people">🧭 AI Governance</a><a data-m="health" href="#health-weight">💪 Health</a></div>
+<div class="subnav" data-m="gaming"><a href="#gaming-roadmap">🗺️ Roadmap</a><a href="#gaming-model">⚙️ Operating model</a><a href="#gaming-automation">🤖 Automation</a><a href="#gaming-progress">📈 Progress tracker</a><a href="#gaming-stats">📊 Stats</a></div>
+<div class="subnav" data-m="health"><a href="#health-weight">⚖️ Weight tracker</a><a href="#health-workout">🏋️ Workout per month</a><a href="#health-challenges">🏁 90-day challenges</a></div>
+<div class="subnav" data-m="ai"><a href="#ai-people">👤 People</a><a href="#ai-events">📅 Events</a><a href="#ai-questions">💡 Questions</a><a href="#ai-learn">📚 Things to learn</a><a href="#ai-books">📖 Books</a></div>
+</nav>
+<div class="layout">
+<aside class="gta card" id="gta"><details id="gtad" open><summary>🔥 GTA VI · top 2 news</summary>
+<p class="cd">Launch <b>19 Nov 2026</b> · <span class="tag hi" data-days="2026-11-19" data-past="out now"></span></p>
+<div class="item"><span class="tag mid">10 Nov · Rockstar</span><b>Pre-load is live</b><p>Rockstar says the game targets 30 fps, PS5 Pro adds PSSR and ray-traced shadows, and Xbox One can stream it via Xbox Cloud Gaming from launch.</p></div>
+<div class="item"><span class="tag mid">9–11 Nov · Sony, Microsoft</span><b>Most pre-ordered game ever</b><p>Both stores say GTA VI beats every earlier game, and Take-Two kept the 19 Nov date while guiding launch-quarter sales to $3.35–3.5B.</p></div>
+<a class="btn" href="https://gta6times.com/gta-6/updates" target="_blank" rel="noopener">All updates</a><a class="btn" href="https://www.rockstargames.com/newswire" target="_blank" rel="noopener">Rockstar</a>
+</details></aside>
+<aside class="hfacts card" id="hfacts"><h3>✨ Health facts</h3><div id="hf-list"></div><p class="hf-note">Weight months use the start and end from each month’s notes box. Some readings were hard to read.</p></aside>
+<main>
+<div class="panel" id="v-gaming-roadmap">
+<h2 class="ph">Roadmap<small>Where the channel is heading, with the boards that track it</small></h2><div class="cols" id="road">
+  <div class="card col"><h3>Now</h3>
+    <label><input type="checkbox" data-k="n1"><span>Post gaming log updates via Buffer</span></label>
+    <label><input type="checkbox" data-k="n2"><span>Upload Shorts/Reels via Metricool</span></label>
+    <label><input type="checkbox" data-k="n3"><span>Keep progress tweets going (GTA V, RDR2, First Light 007)</span></label>
+  </div>
+  <div class="card col"><h3>Next</h3>
+    <label><input type="checkbox" data-k="x1"><span>Publish 5–10 minute YouTube videos consistently</span></label>
+    <label><input type="checkbox" data-k="x2"><span>Reach Twitch Affiliate requirements (0/4 so far)</span></label>
+    <label><input type="checkbox" data-k="x3"><span>Grow followers and replies on social</span></label>
+  </div>
+  <div class="card col"><h3>Later</h3>
+    <label><input type="checkbox" data-k="l1"><span>Track money spent per game vs. returns</span></label>
+    <label><input type="checkbox" data-k="l2"><span>Build a catalogue of games without zombies or supernatural threats</span></label>
+    <label><input type="checkbox" data-k="l3"><span>Refine prompts and automation to save time</span></label>
+  </div>
+</div>
+<div class="grid" style="margin-top:12px"><div class="card"><h3>Roadmap</h3><p>Visual board and written plan.</p>
+    <a class="btn" href="https://miro.com/app/board/uXjVHPODZmo=/" target="_blank" rel="noopener">Miro board</a>
+    <a class="btn" href="https://app.notion.com/p/Gaming-Roadmap-3694c6fee41b8015be23e153a10f3a67?pvs=21" target="_blank" rel="noopener">Notion roadmap</a></div></div>
+</div>
+<div class="panel" id="v-gaming-model">
+<h2 class="ph">Operating model<small>From PS5 gameplay to posts on every platform</small></h2><div class="flow">
+  <div class="step"><b>Create</b><span>Gameplay captured on PS5</span></div>
+  <div class="step"><b>Store &amp; upload</b><span>PS5 storage, then YouTube and Twitch</span></div>
+  <div class="step"><b>Convert</b><span>Cut long videos into Shorts</span>
+    <div class="chips"><span>Vizard</span><span>Opus Clip</span><span>Adobe Express</span></div></div>
+  <div class="step"><b>Finish on laptop</b><span>Review and polish the clips</span></div>
+  <div class="step"><b>Automate</b><span>Schedule posts</span>
+    <div class="chips"><span>Buffer</span><span>Metricool</span></div></div>
+  <div class="step"><b>Post</b><span>Publish everywhere</span>
+    <div class="chips"><span>Instagram</span><span>Threads</span><span>X</span><span>Reddit</span><span>YouTube</span></div></div>
+</div>
+<p class="note" style="margin-top:10px">Buffer handles gaming log posts (Instagram, Threads, X); Metricool handles reel uploads (YouTube, Instagram, Threads).</p>
+</div>
+<div class="panel" id="v-gaming-automation">
+<h2 class="ph">Automation<small>Scheduling tools and Shorts creation tools</small></h2><div class="grid"><div class="card"><h3>Automation</h3><p>Scheduling and posting tools.</p>
+    <a class="btn" href="https://publish.buffer.com/channels/69d2719a031bfa423cd0dfe7/calendar/month?date=1780069762874" target="_blank" rel="noopener">Buffer</a>
+    <a class="btn" href="https://app.metricool.com/planner/history?blogId=6287981&amp;userId=4846196" target="_blank" rel="noopener">Metricool</a></div><div class="card"><h3>Shorts creation</h3><p>Turn long videos into short clips.</p>
+    <a class="btn" href="https://vizard.ai/workspace" target="_blank" rel="noopener">Vizard</a>
+    <a class="btn" href="https://clip.opus.pro/workflow" target="_blank" rel="noopener">Opus</a>
+    <a class="btn" href="https://new.express.adobe.com/" target="_blank" rel="noopener">Adobe Express</a></div></div>
+</div>
+<div class="panel" id="v-gaming-progress">
+<h2 class="ph">Progress tracker<small>Content status, draft tweets and planning pages</small></h2><div class="grid">
+  <div class="card"><h3>Content status</h3><p>What is uploaded and what is pending.</p>
+    <a class="btn" href="https://app.notion.com/p/Shorts-Reel-Upload-Status-3694c6fee41b808ea3f9cf58148566ca?pvs=21" target="_blank" rel="noopener">Shorts/Reel upload</a>
+    <a class="btn" href="https://app.notion.com/p/Youtube-5-to-10-mins-Videos-Status-38d4c6fee41b80adbbf3d4094e9cf6a0?pvs=21" target="_blank" rel="noopener">YouTube 5–10 min</a></div>
+  <div class="card"><h3>Draft tweets</h3><p>Progress updates per game.</p>
+    <a class="btn" href="https://app.notion.com/p/30-Day-progress-draft-tweets-3234c6fee41b80628253c47ce9056b35?pvs=21" target="_blank" rel="noopener">30 day</a>
+    <a class="btn" href="https://app.notion.com/p/First-Light-007-Progress-Update-Draft-Tweets-34d4c6fee41b805c8e69f6ac21e9558b?pvs=21" target="_blank" rel="noopener">First Light 007</a>
+    <a class="btn" href="https://app.notion.com/p/GTA-V-X-Progress-Update-Draft-tweets-32a4c6fee41b807abf45fb528431d438?pvs=21" target="_blank" rel="noopener">GTA V</a>
+    <a class="btn" href="https://app.notion.com/p/RDR2-X-Progress-Update-Draft-tweets-3234c6fee41b809599abf92a648b772e?pvs=21" target="_blank" rel="noopener">RDR2</a></div>
+  <div class="card"><h3>Planning</h3><p>Prompts, spend and game picks.</p>
+    <a class="btn" href="https://app.notion.com/p/Prompts-3dc4c6fee41b808f9331f7493eb41aa8?pvs=21" target="_blank" rel="noopener">Prompts</a>
+    <a class="btn" href="https://app.notion.com/p/Games-amount-spent-3894c6fee41b8097a93ed7498b24e163?pvs=21" target="_blank" rel="noopener">Games amount spent</a>
+    <a class="btn" href="https://app.notion.com/p/List-of-Games-without-zombies-and-super-natural-threat-38b4c6fee41b80ba9e74f01d5bd233b0?pvs=21" target="_blank" rel="noopener">Games without zombies</a></div>
+</div>
+</div>
+<div class="panel" id="v-gaming-stats">
+<h2 class="ph">Stats<small>Live YouTube channel stats, plus the latest social activity snapshot</small></h2>
+<div class="card yt-card" id="yt">
+  <div class="yt-head">
+    <div><h3>▶️ YouTube channel</h3><p id="yt-status">Not connected yet. Add your API key and channel to start.</p></div>
+    <div class="yt-actions">
+      <button type="button" class="yt-btn pri" id="yt-refresh"><span id="yt-ico">↻</span> Refresh</button>
+      <button type="button" class="yt-btn" id="yt-gear" aria-expanded="false" aria-controls="yt-cfg">⚙️ Settings</button>
+    </div>
+  </div>
+  <div class="yt-cfg" id="yt-cfg" hidden>
+    <label>YouTube Data API v3 key<input type="password" id="yt-key" autocomplete="off" spellcheck="false" placeholder="AIza…"></label>
+    <label>Channel handle or ID<input type="text" id="yt-chan" autocomplete="off" spellcheck="false" placeholder="@ComradeMonk or UC…"></label>
+    <p class="yt-warn">The key is saved only in this browser. Because it sits in a page anyone can open, restrict it in Google Cloud Console to the YouTube Data API v3 and to your site’s address.</p>
+    <div class="yt-actions"><button type="button" class="yt-btn pri" id="yt-save">Save and fetch</button><button type="button" class="yt-btn" id="yt-clear">Clear key and data</button></div>
+  </div>
+  <p class="yt-msg" id="yt-msg" role="status" aria-live="polite"></p>
+  <div id="yt-out"></div>
+</div>
+<h3 class="sub">Social activity snapshot<small>From your latest activity screenshot</small></h3>
+<div class="grid">
+  <div class="card stat"><div class="d">Posts</div><div class="n">5</div><div class="d flat">Previous: 6</div></div>
+  <div class="card stat"><div class="d">Views</div><div class="n">892</div><div class="d up">▲ 18% vs. 755 previous</div></div>
+  <div class="card stat"><div class="d">Replies</div><div class="n">0</div><div class="d flat">Previous: 0</div></div>
+  <div class="card stat"><div class="d">New followers</div><div class="n">1</div><div class="d up">▲ Previous: 0</div></div>
+</div>
+<p style="margin-top:12px"><a class="btn" href="https://app.notion.com/p/Count-3d04c6fee41b806291bcfc60b1cff148?pvs=21" target="_blank" rel="noopener">Open full Count tracker</a></p>
+</div>
+<div class="panel" id="v-ai-people">
+<h2 class="ph">People to know<small>Both featured by Forbes Asia / Asia’s power businesswomen lists</small></h2>
+<div class="grid">
+<div class="card"><div class="who"><div class="av" aria-hidden="true">WX</div><div><h3>Wang Xin</h3><span class="tag mid">AI hardware supply chain</span></div></div>
+<p>Founder and chairwoman of Guangdong Dtech Technology. Started on a toy-factory line in 1989 and now leads a maker of micro drill bits (down to 0.01 mm) used in AI-era circuit boards.</p>
+<div class="news"><b>Latest:</b> Xinhua profiled her rise in June 2026; Dtech signed a strategic deal with Zhen Ding Technology in March 2026; she is also newly on Forbes’ 2026 China rich list.<small>Sources: Xinhua, I-Connect007, Forbes Italia</small></div>
+<a class="btn" href="https://en.wikipedia.org/w/index.php?search=Wang+Xin+Guangdong+Dtech" target="_blank" rel="noopener">Wikipedia search</a>
+<a class="btn" href="https://www.forbes.com/profile/wang-xin/" target="_blank" rel="noopener">Forbes profile</a><a class="btn" href="https://www.google.com/search?tbm=isch&amp;q=Wang+Xin+Guangdong+Dtech+chairwoman" target="_blank" rel="noopener">Photos</a></div>
+<div class="card"><div class="who"><div class="av" aria-hidden="true">KK</div><div><h3>Kim Kyung-Ah</h3><span class="tag mid">Biotech and AI-era healthcare</span></div></div>
+<p>CEO of Samsung Bioepis since Nov 2024, the first woman outside the founding family to lead a Samsung company. Also heads Samsung Epis Holdings after the spin-off.</p>
+<div class="news"><b>Latest:</b> In July 2026 Samsung Epis Holdings opened its first overseas R&amp;D centre in Beijing, starting a global R&amp;D network.<small>Source: The Korea Times</small></div>
+<a class="btn" href="https://en.wikipedia.org/w/index.php?search=Kyung-Ah+Kim+Samsung+Bioepis" target="_blank" rel="noopener">Wikipedia search</a>
+<a class="btn" href="https://en.wikipedia.org/wiki/Samsung_Bioepis" target="_blank" rel="noopener">Samsung Bioepis</a><a class="btn" href="https://www.google.com/search?tbm=isch&amp;q=Kim+Kyung-ah+Samsung+Bioepis+CEO" target="_blank" rel="noopener">Photos</a></div>
+</div>
+</div>
+<div class="panel" id="v-ai-events">
+<h2 class="ph">Events to follow<small>Tap “Google Calendar” to add with ambresh.rvce@gmail.com as guest. The .ics file carries reminders 7 days and 1 day before.</small></h2>
+<div class="grid" style="grid-template-columns:1fr">
+<div class="card ev"><div><span class="when">6–9 Jan 2027 · Las Vegas</span> <span class="tag hi" data-days="2027-01-06"></span>
+<h3>CES 2027, with the Sabi brain-AI cap demo</h3>
+<p style="margin:0">Sabi (Khosla-backed, $50M seed) plans to show its thought-to-text cap prototype here. Connected to the people and companies above through AI hardware.</p></div>
+<div><a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=CES+2027+(Sabi+brain-AI+cap+demo)&amp;dates=20270106/20270110&amp;location=Las+Vegas+Convention+Center&amp;details=Follow+Sabi+prototype+demo.+Set+reminder+1+week+before.&amp;add=ambresh.rvce@gmail.com">Google Calendar</a>
+<a class="btn ics" href="#" data-t="CES 2027 (Sabi brain-AI cap demo)" data-s="20270106" data-e="20270110" data-l="Las Vegas">.ics</a></div></div>
+<div class="card ev"><div><span class="when">Q1 2027 · date not announced</span> <span class="tag hi" data-days="2027-01-01"></span>
+<h3>MetAI first prototype AI data center</h3>
+<p style="margin:0">Milestone from your notes. Reminder is set for 1 Jan 2027 so you can check for the exact date.</p></div>
+<div><a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Check+MetAI+first+prototype+AI+data+center+(Q1+2027)&amp;dates=20270101/20270102&amp;details=Exact+date+not+announced.+Check+MetAI+news.&amp;add=ambresh.rvce@gmail.com">Google Calendar</a>
+<a class="btn ics" href="#" data-t="Check MetAI first prototype AI data center (Q1 2027)" data-s="20270101" data-e="20270102" data-l="">.ics</a></div></div>
+</div>
+</div>
+<div class="panel" id="v-ai-questions">
+<h2 class="ph">Questions and ideas<small>Grouped by category, with an innovation level</small></h2>
+<div class="grid">
+<div class="card"><h3>AI</h3>
+<span class="tag mid">Innovation: medium-high</span>
+<p><b>How can your voice be used to interpret issues inside your body?</b></p>
+<p>Think speech analysis as a health signal (tone, breathing, strain).</p>
+<a class="btn" href="https://en.wikipedia.org/wiki/Speech_recognition" target="_blank" rel="noopener">Speech recognition</a>
+<a class="btn" href="https://www.google.com/search?q=voice+biomarkers+health+detection+AI" target="_blank" rel="noopener">Similar answers</a>
+<hr style="border:0;border-top:1px solid var(--line);margin:12px 0">
+<span class="tag hi">Innovation: high</span>
+<p><b>Typing: the brain thinks, a device interprets the brain.</b></p>
+<p>Already being tried: Sabi’s cap targets thought-to-text, and Neuralink uses implants.</p>
+<a class="btn" href="https://en.wikipedia.org/wiki/Brain%E2%80%93computer_interface" target="_blank" rel="noopener">Brain-computer interface</a>
+<a class="btn" href="https://www.google.com/search?q=Sabi+brain+AI+cap+thought+to+text" target="_blank" rel="noopener">About Sabi</a></div>
+<div class="card"><h3>Technology</h3>
+<span class="tag low">Innovation: incremental</span>
+<p><b>IFTTT: what can be connected with trigger → action rules?</b></p>
+<p>Use it to link devices and services without code, e.g. wearable alert → message.</p>
+<a class="btn" href="https://ifttt.com" target="_blank" rel="noopener">IFTTT</a>
+<a class="btn" href="https://www.google.com/search?q=IFTTT+wearable+health+automation+examples" target="_blank" rel="noopener">Similar answers</a>
+<hr style="border:0;border-top:1px solid var(--line);margin:12px 0">
+<span class="tag mid">Innovation: medium</span>
+<p><b>Intelligent helmet: predict rider behaviour from data and feed decisions back to the bike.</b></p>
+<a class="btn" href="https://en.wikipedia.org/wiki/Wearable_technology" target="_blank" rel="noopener">Wearable tech</a>
+<a class="btn" href="https://www.google.com/search?q=smart+motorcycle+helmet+sensors+bike+connectivity" target="_blank" rel="noopener">Similar answers</a></div>
+<div class="card"><h3>Innovation and safety</h3>
+<span class="tag hi">Innovation: high</span>
+<p><b>After an accident the helmet stayed intact. Can it connect to a wearable to check vitals and collect brain signals?</b></p>
+<ul class="tight"><li>Helmet sensors (impact, EEG) plus wearable vitals give an early alert.</li></ul>
+<a class="btn" href="https://en.wikipedia.org/wiki/Electroencephalography" target="_blank" rel="noopener">EEG basics</a>
+<a class="btn" href="https://www.google.com/search?q=helmet+crash+detection+vitals+wearable" target="_blank" rel="noopener">Similar answers</a>
+<hr style="border:0;border-top:1px solid var(--line);margin:12px 0">
+<span class="tag warn">Open question</span>
+<p><b>Is it a duplicate of existing health wearables?</b></p>
+<p>Partly. The difference would be head-level data plus action on the bike. Check existing products first.</p>
+<a class="btn" href="https://www.google.com/search?q=smart+helmet+health+wearable+comparison" target="_blank" rel="noopener">Compare</a></div>
+</div>
+</div>
+<div class="panel" id="v-ai-learn">
+<h2 class="ph">Things to learn<small>Notes dated 15/11/2026, from Open Source For You and Forbes Asia (Nov 2026 issues)</small></h2>
+<div class="card"><h3>Open Source For You: Contents summary</h3>
+<p>The issue focuses on IoT, edge computing and AI. Page numbers are in brackets.</p>
+<ul class="tight">
+<li><b>IoT security</b> (56, 60): zero-trust module, device authentication and data encryption. <a href="https://owasp.org/www-project-internet-of-things/" target="_blank" rel="noopener">OWASP IoT</a></li>
+<li><b>Edge computing</b> (50, 64, 69): Kubernetes at the edge, Open Horizon, an open source edge AI platform. <a href="https://kubernetes.io" target="_blank" rel="noopener">Kubernetes</a></li>
+<li><b>Lightweight AI agents</b> (53) and <b>ESP32-C3</b> board projects (73). <a href="https://www.espressif.com/en/products/socs/esp32-c3" target="_blank" rel="noopener">ESP32-C3</a></li>
+<li><b>Responsible AI</b> (83): secure and responsible AI with SAIF. <a href="https://safety.google/cybersecurity-advancements/saif/" target="_blank" rel="noopener">Google SAIF</a></li>
+<li><b>Distributed systems</b> (90). <a href="https://en.wikipedia.org/wiki/Distributed_computing" target="_blank" rel="noopener">Overview</a></li>
+<li><b>Quantum computing</b> (34, 40, 93): convergence with physical AI, Hadamard gate. <a href="https://en.wikipedia.org/wiki/Quantum_computing" target="_blank" rel="noopener">Overview</a></li>
+<li><b>Open standards for IoT</b> (46), supply chains and retail (80), Open Source India 2026 (19). <a href="https://www.opensourceforu.com" target="_blank" rel="noopener">OSFY</a></li>
+</ul></div>
+<div class="card" style="margin-top:12px"><h3>Brain-computer interfaces and Sabi</h3>
+<p>Neuralink needs brain surgery. Precision Neuroscience and Synchron use less invasive devices. Sabi wants an everyday cap to talk to a personal AI agent, because “we don’t have enough surgical rooms.” A wired lab prototype transcribed thoughts with up to 77% accuracy (company claim), and experts are sceptical.</p>
+<a class="btn" href="https://www.google.com/search?q=Sabi+Khosla+brain+cap+Forbes" target="_blank" rel="noopener">Read more</a>
+<a class="btn" href="https://en.wikipedia.org/wiki/Neuralink" target="_blank" rel="noopener">Neuralink</a></div>
+<div class="card" style="margin-top:12px"><h3>MetAI: connecting the dots</h3>
+<p>Taiwan’s MetAI turns factory blueprints into digital twins on Nvidia Omniverse. Clients include TSMC and Micron, and Cooler Master is its first AI data center deal. CEO Daniel Yu and CTO Renton Hsu aim at data center builders next.</p>
+<div class="diagram"><svg viewBox="0 0 360 600" role="img" aria-label="MetAI strategy: blueprints to digital twin to synthetic data to customers to AI data centers">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9aa0bb"/></marker></defs>
+<g stroke="#9aa0bb" stroke-width="2" marker-end="url(#ar)" fill="none"><path d="M180 84V110"/><path d="M180 178V204"/><path d="M180 272V298"/><path d="M180 366V392"/><path d="M180 460V486"/></g>
+<g stroke-width="2"><rect x="30" y="20" width="300" height="64" rx="12" fill="#0b7a7c22" stroke="#0b7a7c"/><rect x="30" y="114" width="300" height="64" rx="12" fill="#e8751a22" stroke="#e8751a"/><rect x="30" y="208" width="300" height="64" rx="12" fill="#0b7a7c22" stroke="#0b7a7c"/><rect x="30" y="302" width="300" height="64" rx="12" fill="#e8751a22" stroke="#e8751a"/><rect x="30" y="396" width="300" height="64" rx="12" fill="#12915a33" stroke="#12915a"/><rect x="30" y="490" width="300" height="90" rx="12" fill="#12915a33" stroke="#12915a"/></g>
+<g text-anchor="middle" font-size="15" font-weight="700"><text x="180" y="48">1. Blueprints</text><text x="180" y="142">2. MetGen digital twin</text><text x="180" y="236">3. Synthetic data</text><text x="180" y="330">4. Today’s customers</text><text x="180" y="424">5. NEXT: AI data centers</text><text x="180" y="518">6. Goal: scale up</text></g>
+<g text-anchor="middle" font-size="12.5"><text x="180" y="68">Fab and warehouse CAD plans</text><text x="180" y="162">AI + 3D on Nvidia Omniverse</text><text x="180" y="256">Robots and AI train virtually first</text><text x="180" y="350">TSMC · Micron · Kenmec</text><text x="180" y="444">Cooler Master deal; prototype Q1 2027</text><text x="180" y="540">US expansion, break-even targeted for Dec 2026,</text><text x="180" y="558">revenue up 5–6x in 2027 (CEO’s projection)</text></g></svg></div>
+<p style="font-size:.88rem;color:var(--muted);margin:4px 0 8px">Why it matters: PwC expects global data center capex to pass $5 trillion in 2030 and reach $32 trillion by 2050.</p>
+<a class="btn" href="https://www.google.com/search?q=MetAI+Technology+digital+twin+TSMC+Nvidia" target="_blank" rel="noopener">MetAI news</a>
+<a class="btn" href="https://techcrunch.com/2025/01/14/nvidia-backs-metai-a-taiwanese-startup-that-creates-ai-powered-digital-twins/" target="_blank" rel="noopener">TechCrunch story</a></div>
+</div>
+<div class="panel" id="v-ai-books">
+<h2 class="ph">Books to read<small>Starred titles ★ are your additional recommendations</small></h2><div class="grid"><div class="card book"><svg class="cover" viewBox="0 0 120 170" role="img" aria-label="Illustrative cover for Human Centered AI"><rect width="120" height="170" rx="6" fill="#0b7a7c"/><circle cx="96" cy="20" r="40" fill="#e8751a" opacity=".45"/><circle cx="14" cy="160" r="34" fill="#e8751a" opacity=".3"/><rect width="7" height="170" fill="#000" opacity=".22"/><text x="60" y="30" text-anchor="middle" font-size="8" letter-spacing="2" fill="#fff" opacity=".85">AI READING LIST</text><text x="60" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Human</text><text x="60" y="91" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Centered</text><text x="60" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">AI</text><text x="60" y="152" text-anchor="middle" font-size="9" fill="#fff">Ben Shneiderman</text></svg><div class="info"><h3>Human Centered AI</h3><p>Ben Shneiderman</p><span class="tag hi">Ordered</span><br><a class="btn" href="https://www.amazon.in/s?k=Human+Centered+AI+Ben+Shneiderman&amp;i=stripbooks" target="_blank" rel="noopener">Buy on Amazon.in</a></div></div><div class="card book"><svg class="cover" viewBox="0 0 120 170" role="img" aria-label="Illustrative cover for Responsible Artificial Intelligence"><rect width="120" height="170" rx="6" fill="#e8751a"/><circle cx="96" cy="20" r="40" fill="#0b4f55" opacity=".45"/><circle cx="14" cy="160" r="34" fill="#0b4f55" opacity=".3"/><rect width="7" height="170" fill="#000" opacity=".22"/><text x="60" y="30" text-anchor="middle" font-size="8" letter-spacing="2" fill="#fff" opacity=".85">AI READING LIST</text><text x="60" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Responsible</text><text x="60" y="91" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Artificial</text><text x="60" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Intelligence</text><text x="60" y="152" text-anchor="middle" font-size="9" fill="#fff">Virginia Dignum</text></svg><div class="info"><h3>Responsible Artificial Intelligence ★</h3><p>Virginia Dignum</p><span class="tag warn">Not ordered</span><br><a class="btn" href="https://www.amazon.in/s?k=Responsible+Artificial+Intelligence+Virginia+Dignum&amp;i=stripbooks" target="_blank" rel="noopener">Buy on Amazon.in</a></div></div><div class="card book"><svg class="cover" viewBox="0 0 120 170" role="img" aria-label="Illustrative cover for The Alignment Problem"><rect width="120" height="170" rx="6" fill="#0b4f55"/><circle cx="96" cy="20" r="40" fill="#f2a65a" opacity=".45"/><circle cx="14" cy="160" r="34" fill="#f2a65a" opacity=".3"/><rect width="7" height="170" fill="#000" opacity=".22"/><text x="60" y="30" text-anchor="middle" font-size="8" letter-spacing="2" fill="#fff" opacity=".85">AI READING LIST</text><text x="60" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">The</text><text x="60" y="91" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Alignment</text><text x="60" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Problem</text><text x="60" y="152" text-anchor="middle" font-size="9" fill="#fff">Brian Christian</text></svg><div class="info"><h3>The Alignment Problem ★</h3><p>Brian Christian</p><span class="tag warn">Not ordered</span><br><a class="btn" href="https://www.amazon.in/s?k=The+Alignment+Problem+Brian+Christian&amp;i=stripbooks" target="_blank" rel="noopener">Buy on Amazon.in</a></div></div><div class="card book"><svg class="cover" viewBox="0 0 120 170" role="img" aria-label="Illustrative cover for Weapons of Math Destruction"><rect width="120" height="170" rx="6" fill="#7a3b0b"/><circle cx="96" cy="20" r="40" fill="#14a3a3" opacity=".45"/><circle cx="14" cy="160" r="34" fill="#14a3a3" opacity=".3"/><rect width="7" height="170" fill="#000" opacity=".22"/><text x="60" y="30" text-anchor="middle" font-size="8" letter-spacing="2" fill="#fff" opacity=".85">AI READING LIST</text><text x="60" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Weapons</text><text x="60" y="91" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">of Math</text><text x="60" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Destruction</text><text x="60" y="152" text-anchor="middle" font-size="9" fill="#fff">Cathy O’Neil</text></svg><div class="info"><h3>Weapons of Math Destruction ★</h3><p>Cathy O’Neil</p><span class="tag warn">Not ordered</span><br><a class="btn" href="https://www.amazon.in/s?k=Weapons+of+Math+Destruction+Cathy+ONeil&amp;i=stripbooks" target="_blank" rel="noopener">Buy on Amazon.in</a> <a class="btn" href="https://en.wikipedia.org/wiki/Weapons_of_Math_Destruction" target="_blank" rel="noopener">Wikipedia</a></div></div></div><p class="note" style="margin-top:12px">Covers are original illustrations, not the publishers’ artwork. Amazon links open an Amazon India search for the title.</p>
+
+</div>
+<div class="panel" id="v-health-weight">
+<h2 class="ph">Weight tracker<small>Daily weight in kg, read from handwritten calendar notes (Jan–Nov 2026)</small></h2>
+<div class="wt-stats" id="wt-stats"></div>
+<div class="wt-tabs" role="tablist" aria-label="Weight views"><button class="wt-tab" role="tab" id="wt-tm" aria-selected="true">Month wise</button><button class="wt-tab" role="tab" id="wt-td" aria-selected="false">Day wise</button></div>
+<div id="wt-pm"><div class="card"><div class="wt-box"><canvas id="wt-cm" role="img" aria-label="Monthly start, end and average weight in kg"></canvas></div>
+<div class="wt-scroll"><table class="wt-table" id="wt-tbl"></table></div></div>
+<p class="note">Start and end come from each month’s notes box; the average is taken over the daily entries that could be read.</p></div>
+<div id="wt-pd" hidden><div class="wt-chips" id="wt-chips"></div>
+<div class="card"><div class="wt-box"><canvas id="wt-cd" role="img" aria-label="Daily weight in kg"></canvas></div>
+<div class="wt-opts"><label><input type="checkbox" id="wt-unc" checked> Show uncertain readings (red ring)</label>
+<label><input type="checkbox" id="wt-cal" checked> Show calories burnt (Jun–Aug)</label></div></div>
+<p class="note">Uncertain readings are ones where the handwriting was hard to read.</p></div>
+</div>
+<div class="panel" id="v-health-workout">
+<h2 class="ph">Workout per month<small>Days worked out each month, read from your handwritten note, set against your weight</small></h2>
+<div class="wt-stats" id="wk-stats"></div>
+<div class="card"><div class="wt-box"><canvas id="wk-c" role="img" aria-label="Days worked out per month with monthly average weight"></canvas></div>
+<div class="wt-scroll"><table class="wt-table" id="wk-tbl"></table></div></div>
+<div class="card wk-insights"><h3>💡 What the numbers say</h3>
+<ul class="tight">
+<li><b>Steady build, then a plateau.</b> Workout days climbed from 12 in Jan to a peak of 20 in Jun, then settled at 15–18 a month from Jul to Oct.</li>
+<li><b>Later months were heavier on training.</b> Jan–May averaged 14.6 days a month (73 total); Jun–Oct averaged 17.2 (86 total). The average weight in Jun–Oct was about 1 kg lower (85.15 vs 86.15 kg).</li>
+<li><b>More workout days went with a lower average weight.</b> Across the ten months the link is moderate (r ≈ −0.46). But weight was drifting down all year while workouts rose, so this is a pattern, not proof that one caused the other.</li>
+<li><b>Month-to-month change shows no clean link.</b> Jun had the most workout days (20) but a flat 0.00 kg change. Mar (15 days) was the best loss month at −1.65 kg, and Sep (15 days) gained +0.95 kg. Monthly start-to-end change is noisy, so the monthly average is the fairer measure.</li>
+<li><b>Watch the Sep dip.</b> Sep’s 15 days was the lowest since Mar, and it was a gaining month. Oct’s 16 days came with the lowest monthly average of the year (84.65 kg).</li>
+<li><b>Share of days.</b> Jan–Oct you trained on about 52% of days (159 of 304). Jun was the highest at about 67%.</li>
+</ul>
+<p class="note" style="margin-top:6px">Based on 10 months of data, so treat the patterns as hints. Nov and Dec will appear once their days are added to the note.</p></div>
+</div>
+<div class="panel" id="v-health-challenges">
+<h2 class="ph">90-day challenges<small>Tap a day to mark it done. Check-ins are saved in this browser only.</small></h2>
+<div id="ch-list"></div>
+</div>
+</main></div>
+<p class="note" id="foot"></p>
+<p class="note" id="ver">Version 5.2.0 · 20 Nov 2026 · v1 gaming roadmap · v2 AI Governance · v3 two-section layout · v4 teal/orange theme, GTA VI news, book covers and Amazon India links · v5 Health section with weight tracker and 90-day challenges · v5.1 workout per month and health facts · v5.2 live YouTube stats with refresh button.</p>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+(function(){
+  var D={"months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov"], "daily": [[1, 1, 87.2, 0], [1, 2, 87.2, 0], [1, 5, 86.7, 0], [1, 7, 86.7, 0], [1, 8, 86.35, 0], [1, 10, 86.85, 0], [1, 13, 87.05, 0], [1, 14, 86.85, 0], [1, 15, 86.85, 0], [1, 16, 86.85, 0], [1, 19, 86.85, 0], [1, 20, 86.85, 0], [1, 21, 86.4, 0], [1, 22, 86.35, 1], [1, 27, 87.5, 1], [1, 30, 86.35, 1], [1, 31, 85.8, 0], [2, 1, 85.25, 0], [2, 2, 85.25, 0], [2, 9, 87.4, 0], [2, 10, 87.4, 0], [2, 11, 86.75, 0], [2, 12, 86.75, 0], [2, 13, 86.75, 0], [2, 16, 86.5, 1], [2, 23, 86.0, 0], [2, 24, 86.0, 0], [2, 25, 86.0, 0], [2, 28, 86.65, 0], [3, 2, 86.65, 0], [3, 3, 86.15, 1], [3, 4, 86.15, 0], [3, 11, 86.2, 0], [3, 13, 86.6, 1], [3, 16, 86.2, 0], [3, 17, 86.2, 0], [3, 19, 86.0, 1], [3, 26, 85.5, 1], [3, 27, 85.0, 0], [3, 31, 85.0, 0], [4, 1, 85.0, 0], [4, 2, 85.0, 0], [4, 3, 85.0, 0], [4, 7, 85.5, 0], [4, 8, 85.5, 0], [4, 15, 85.55, 1], [4, 16, 85.9, 1], [4, 17, 85.9, 1], [4, 22, 85.55, 0], [4, 23, 85.05, 0], [4, 24, 85.05, 0], [4, 25, 85.05, 0], [4, 28, 85.5, 1], [4, 29, 85.55, 0], [5, 2, 85.85, 0], [5, 3, 85.85, 0], [5, 4, 86.85, 1], [5, 5, 85.85, 1], [5, 15, 85.85, 1], [5, 17, 86.75, 1], [5, 24, 85.95, 0], [5, 25, 86.65, 0], [5, 26, 85.9, 0], [5, 29, 86.7, 0], [5, 30, 86.7, 0], [6, 2, 85.9, 0], [6, 3, 86.3, 0], [6, 4, 86.2, 0], [6, 5, 86.3, 0], [6, 6, 85.55, 0], [6, 7, 85.9, 0], [6, 9, 85.9, 0], [6, 10, 85.9, 0], [6, 12, 86.9, 1], [6, 13, 86.2, 0], [6, 16, 85.8, 0], [6, 17, 85.95, 0], [6, 22, 85.2, 1], [6, 23, 86.2, 0], [6, 24, 85.15, 0], [7, 5, 86.7, 0], [7, 6, 85.2, 0], [7, 7, 85.2, 0], [7, 13, 84.2, 0], [7, 16, 84.7, 0], [7, 23, 84.6, 0], [7, 24, 84.6, 0], [7, 30, 84.25, 0], [8, 3, 85.5, 1], [8, 4, 85.5, 1], [8, 5, 84.9, 0], [8, 6, 84.9, 0], [8, 7, 84.9, 0], [8, 14, 84.55, 1], [8, 18, 84.55, 0], [8, 19, 84.55, 0], [8, 20, 84.55, 0], [9, 6, 84.3, 1], [9, 23, 85.55, 0], [9, 24, 84.8, 0], [9, 25, 85.85, 1], [9, 30, 86.1, 0], [10, 1, 85.05, 0], [10, 4, 84.7, 1], [10, 5, 85.35, 0], [10, 7, 84.8, 0], [10, 8, 84.8, 0], [10, 10, 84.8, 0], [10, 11, 84.8, 1], [10, 12, 84.8, 0], [10, 22, 84.2, 1], [10, 27, 83.2, 1], [11, 1, 83.65, 1], [11, 2, 85.05, 1], [11, 3, 84.5, 0], [11, 4, 84.5, 0], [11, 5, 84.5, 0], [11, 11, 85.65, 0], [11, 12, 85.0, 0], [11, 13, 85.1, 0], [11, 16, 86.05, 1], [11, 17, 85.6, 0]], "cal": [[6, 3, 375], [6, 5, 285], [6, 6, 316], [6, 7, 380], [6, 13, 423], [6, 16, 262], [6, 30, 412], [7, 14, 520], [7, 15, 550], [7, 21, 508], [7, 22, 408], [7, 23, 392], [7, 24, 510], [8, 5, 400]], "se": {"1": [87.2, 85.8], "2": [85.25, 86.65], "3": [86.65, 85.0], "4": [86.0, 85.55], "5": [85.85, 86.7], "6": [86.7, 86.7], "7": [86.7, 85.5], "8": [85.5, 85.05], "9": [85.05, 86.0], "10": [85.05, 83.65]}};
+  var M=D.months,rows,by={},sel=0,view="m",cm=null,cd=null;
+  function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()}
+  function doy(m,d){return Math.round((Date.UTC(2026,m-1,d)-Date.UTC(2026,0,1))/864e5)+1}
+  function lab(x){var t=new Date(Date.UTC(2026,0,x));return M[t.getUTCMonth()]+" "+t.getUTCDate()}
+  function avg(a){return a.reduce(function(s,v){return s+v},0)/a.length}
+  D.daily.forEach(function(r){(by[r[0]]=by[r[0]]||[]).push({d:r[1],w:r[2],u:r[3]})});
+  rows=M.map(function(n,i){var m=i+1,v=by[m],se=D.se[m],ws=v.map(function(x){return x.w});
+    return{n:n,m:m,c:v.length,avg:avg(ws),min:Math.min.apply(null,ws),max:Math.max.apply(null,ws),s:se?se[0]:null,e:se?se[1]:null}});
+  var all=D.daily.map(function(x){return x[2]}),last=D.daily[D.daily.length-1];
+  var stats=[[all[0].toFixed(2),"First reading (Jan 1)"],[all[all.length-1].toFixed(2),"Latest reading ("+lab(doy(last[0],last[1]))+")"],[Math.min.apply(null,all).toFixed(2),"Lowest"],[(all[all.length-1]-all[0]).toFixed(2),"Net change (kg)"]];
+  document.getElementById("wt-stats").innerHTML=stats.map(function(s){return '<div class="wt-stat"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>'}).join("");
+  document.getElementById("wt-tbl").innerHTML="<tr><th>Month</th><th>Start</th><th>End</th><th>Change</th><th>Average</th><th>Low</th><th>High</th><th>Entries</th></tr>"+rows.map(function(r){
+    var c=r.s==null?null:r.e-r.s;
+    return "<tr><td>"+r.n+"</td><td>"+(r.s==null?"–":r.s)+"</td><td>"+(r.e==null?"–":r.e)+"</td><td class=\""+(c==null?"":c<=0?"wt-dn":"wt-up")+"\">"+(c==null?"–":(c>0?"+":"")+c.toFixed(2))+"</td><td>"+r.avg.toFixed(2)+"</td><td>"+r.min+"</td><td>"+r.max+"</td><td>"+r.c+"</td></tr>"}).join("");
+  function tick(){return{color:css("--muted")}}
+  function grid(){return{color:css("--line")}}
+  function monthChart(){
+    if(cm)cm.destroy();
+    cm=new Chart(document.getElementById("wt-cm"),{type:"line",data:{labels:M,datasets:[
+      {label:"Start",data:rows.map(function(r){return r.s}),borderColor:css("--muted"),backgroundColor:css("--muted"),borderDash:[5,4],tension:.25},
+      {label:"End",data:rows.map(function(r){return r.e}),borderColor:css("--accent2"),backgroundColor:css("--accent2"),borderDash:[5,4],tension:.25},
+      {label:"Average",data:rows.map(function(r){return +r.avg.toFixed(2)}),borderColor:css("--accent"),backgroundColor:css("--accent"),borderWidth:3,tension:.25}]},
+      options:{responsive:true,maintainAspectRatio:false,interaction:{mode:"index",intersect:false},plugins:{legend:{labels:{color:css("--text")}}},scales:{x:{ticks:tick(),grid:grid()},y:{title:{display:true,text:"kg",color:css("--muted")},ticks:tick(),grid:grid()}}}});
+  }
+  function dayChart(){
+    if(cd)cd.destroy();
+    var showU=document.getElementById("wt-unc").checked,showC=document.getElementById("wt-cal").checked;
+    var ms=sel?[sel]:rows.map(function(r){return r.m});
+    var pts=D.daily.filter(function(x){return ms.indexOf(x[0])>-1&&(showU||!x[3])}).map(function(x){return{x:doy(x[0],x[1]),y:x[2],u:x[3]}});
+    var cal=showC?D.cal.filter(function(x){return ms.indexOf(x[0])>-1}).map(function(x){return{x:doy(x[0],x[1]),y:x[2]}}):[];
+    var ds=[{type:"line",label:"Weight (kg)",data:pts,borderColor:css("--accent"),backgroundColor:css("--accent"),pointRadius:4,
+      pointBorderColor:function(p){return p.raw&&p.raw.u?css("--bad"):css("--accent")},
+      pointBorderWidth:function(p){return p.raw&&p.raw.u?2.5:1},
+      pointBackgroundColor:function(p){return p.raw&&p.raw.u?"transparent":css("--accent")},tension:.2,yAxisID:"y"}];
+    if(cal.length)ds.push({type:"bar",label:"Calories burnt",data:cal,backgroundColor:css("--accent2")+"99",barThickness:8,yAxisID:"y2"});
+    var lo=sel?doy(sel,1):1,hi=sel?doy(sel,new Date(2026,sel,0).getDate()):doy(11,30);
+    cd=new Chart(document.getElementById("wt-cd"),{data:{datasets:ds},options:{responsive:true,maintainAspectRatio:false,parsing:false,
+      plugins:{legend:{labels:{color:css("--text")}},tooltip:{callbacks:{title:function(i){return lab(i[0].raw.x)},label:function(c){return c.dataset.yAxisID=="y2"?c.raw.y+" kcal (unit assumed)":c.raw.y+" kg"+(c.raw.u?" (uncertain)":"")}}}},
+      scales:{x:{type:"linear",min:lo,max:hi,ticks:{color:css("--muted"),callback:function(v){return lab(v)},maxTicksLimit:sel?8:11},grid:grid()},
+        y:{title:{display:true,text:"kg",color:css("--muted")},ticks:tick(),grid:grid()},
+        y2:{display:cal.length>0,position:"right",min:0,title:{display:true,text:"kcal",color:css("--muted")},ticks:tick(),grid:{display:false}}}}});
+  }
+  var ch=document.getElementById("wt-chips");
+  ["All"].concat(M).forEach(function(n,i){
+    var b=document.createElement("button");b.className="wt-chip";b.textContent=n;b.setAttribute("aria-pressed",i==0);
+    b.onclick=function(){sel=i;Array.prototype.forEach.call(ch.children,function(c,j){c.setAttribute("aria-pressed",j==i)});if(window.Chart)dayChart()};
+    ch.appendChild(b);
+  });
+  document.getElementById("wt-unc").onchange=function(){if(window.Chart)dayChart()};
+  document.getElementById("wt-cal").onchange=function(){if(window.Chart)dayChart()};
+  function setView(v){
+    view=v;var m=v=="m";
+    document.getElementById("wt-tm").setAttribute("aria-selected",m);
+    document.getElementById("wt-td").setAttribute("aria-selected",!m);
+    document.getElementById("wt-pm").hidden=!m;document.getElementById("wt-pd").hidden=m;
+    drawWeight();
+  }
+  function drawWeight(){
+    if(!window.Chart)return;
+    if(view=="m")monthChart();else dayChart();
+  }
+  document.getElementById("wt-tm").onclick=function(){setView("m")};
+  document.getElementById("wt-td").onclick=function(){setView("d")};
+  function weightVisible(){return document.getElementById("v-health-weight").classList.contains("on")}
+  if(window.matchMedia)matchMedia("(prefers-color-scheme:dark)").onchange=function(){if(weightVisible())drawWeight();if(document.getElementById("v-health-workout").classList.contains("on"))drawWorkout()};
+
+  /* 90-day challenges */
+  var CH=[
+    {k:"nodrink",icon:"🚫",title:"90-day no drinking",desc:"Ninety days without alcohol. Mark each day you stay dry."},
+    {k:"nojunk",icon:"🥗",title:"90-day no junk food",desc:"Ninety days of real food only. Mark each day you keep it clean."},
+    {k:"workout",icon:"🏋️",title:"90-day continuous workout",desc:"A workout every day for ninety days. Mark each day you train."}
+  ];
+  var KEY="cm-health-v1",st={};
+  try{st=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){st={}}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+  function pad(n){return (n<10?"0":"")+n}
+  function ymd(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
+  function utc(s){var p=s.split("-");return Date.UTC(+p[0],+p[1]-1,+p[2])}
+  function dayNum(s){return Math.round((utc(ymd(new Date()))-utc(s))/864e5)+1}
+  function fmt(ms){return new Date(ms).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"})}
+  var list=document.getElementById("ch-list"),armed={};
+  CH.forEach(function(c){
+    var el=document.createElement("div");el.className="card ch-card";el.id="ch-"+c.k;list.appendChild(el);
+    el.addEventListener("click",function(ev){
+      var b=ev.target.closest("button");if(!b||b.disabled)return;
+      var s=st[c.k]=st[c.k]||{start:null,done:[]},act=b.dataset.act;
+      if(act=="start"){s.start=ymd(new Date())}
+      else if(act=="day"||act=="today"){
+        var n=act=="today"?dayNum(s.start):+b.dataset.n,i=s.done.indexOf(n);
+        if(i>-1)s.done.splice(i,1);else s.done.push(n);
+      }else if(act=="restart"){
+        if(!armed[c.k]){armed[c.k]=setTimeout(function(){armed[c.k]=null;draw(c)},3000);draw(c);return}
+        clearTimeout(armed[c.k]);armed[c.k]=null;st[c.k]={start:ymd(new Date()),done:[]};
+      }
+      save();draw(c);
+    });
+    el.addEventListener("change",function(ev){
+      if(ev.target.type!="date")return;
+      var v=ev.target.value;if(!/^\d{4}-\d{2}-\d{2}$/.test(v))return;
+      var s=st[c.k]=st[c.k]||{start:null,done:[]};s.start=v;save();draw(c);
+    });
+    draw(c);
+  });
+  function draw(c){
+    var s=st[c.k]||{start:null,done:[]},el=document.getElementById("ch-"+c.k),done={};
+    (s.done||[]).forEach(function(n){done[n]=1});
+    var started=!!s.start,t=started?dayNum(s.start):0,cnt=0,n;
+    for(n=1;n<=90;n++)if(done[n])cnt++;
+    var streak=0;
+    if(started&&t>=1){n=Math.min(t,90);if(!done[n])n--;while(n>=1&&done[n]){streak++;n--}}
+    var msg;
+    if(!started)msg="Not started yet. Begin today or pick a start date.";
+    else if(t<1)msg="Starts on "+fmt(utc(s.start))+".";
+    else if(t<=90)msg="Day "+t+" of 90 · ends "+fmt(utc(s.start)+89*864e5);
+    else msg=cnt==90?"🎉 Challenge complete: all 90 days done.":"Challenge window finished: "+cnt+" of 90 days done.";
+    var cells="";
+    for(n=1;n<=90;n++){
+      var cls="ch-day",dis="";
+      if(!started||n>t)dis=" disabled";
+      if(done[n])cls+=" done";else if(started&&n<t)cls+=" missed";
+      if(started&&n==t)cls+=" today";
+      cells+='<button class="'+cls+'" data-act="day" data-n="'+n+'" aria-pressed="'+(done[n]?"true":"false")+'" aria-label="Day '+n+(done[n]?", done":"")+'"'+dis+'>'+n+'</button>';
+    }
+    var h='<div class="ch-head"><h3>'+c.icon+' '+c.title+'</h3><p>'+c.desc+'</p></div>';
+    h+='<p class="ch-msg">'+msg+'</p>';
+    h+='<div class="ch-stats"><div><b>'+cnt+'/90</b><span>Days done</span></div><div><b>'+streak+'</b><span>Current streak</span></div><div><b>'+(started&&t>=1?Math.max(0,90-Math.min(t,90)):90)+'</b><span>Days left</span></div></div>';
+    h+='<div class="ch-bar" role="progressbar" aria-valuemin="0" aria-valuemax="90" aria-valuenow="'+cnt+'"><i style="width:'+(cnt/90*100)+'%"></i></div>';
+    h+='<div class="ch-grid">'+cells+'</div><div class="ch-actions">';
+    if(!started)h+='<button class="ch-btn pri" data-act="start">Start today</button>';
+    else if(t>=1&&t<=90)h+='<button class="ch-btn pri" data-act="today">'+(done[t]?"✓ Today done · undo":"Mark today done")+'</button>';
+    h+='<label>Start date&nbsp;<input type="date" value="'+(s.start||"")+'"></label>';
+    if(started)h+='<button class="ch-btn" data-act="restart">'+(armed[c.k]?"Tap again to restart":"Restart")+'</button>';
+    h+='</div>';
+    el.innerHTML=h;
+  }
+
+  /* Workout per month */
+  var WK=[12,13,15,16,17,20,18,17,15,16,null,null],DIM=[31,28,31,30,31,30,31,31,30,31,30,31],MN=M.concat(["Dec"]),wk=null;
+  (function(){
+    var vals=WK.filter(function(v){return v!=null}),tot=vals.reduce(function(a,b){return a+b},0),days=0,bi=0,i;
+    for(i=0;i<WK.length;i++)if(WK[i]!=null){days+=DIM[i];if(WK[i]>WK[bi])bi=i}
+    var cards=[[tot,"Days worked out"],[(tot/vals.length).toFixed(1),"Average per month"],[MN[bi]+" · "+WK[bi],"Best month (days)"],[Math.round(tot/days*100)+"%","Share of days trained"]];
+    document.getElementById("wk-stats").innerHTML=cards.map(function(s){return '<div class="wt-stat"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>'}).join("");
+    document.getElementById("wk-tbl").innerHTML="<tr><th>Month</th><th>Days worked out</th><th>% of month</th><th>Weight change</th><th>Avg weight</th></tr>"+MN.map(function(n,i){
+      var r=rows[i],c=r&&r.s!=null?r.e-r.s:null;
+      return "<tr><td>"+n+"</td><td>"+(WK[i]==null?"–":WK[i])+"</td><td>"+(WK[i]==null?"–":Math.round(WK[i]/DIM[i]*100)+"%")+"</td><td class=\""+(c==null?"":c<=0?"wt-dn":"wt-up")+"\">"+(c==null?"–":(c>0?"+":"")+c.toFixed(2))+"</td><td>"+(r?r.avg.toFixed(2):"–")+"</td></tr>";
+    }).join("");
+  })();
+  function drawWorkout(){
+    if(!window.Chart)return;
+    if(wk)wk.destroy();
+    wk=new Chart(document.getElementById("wk-c"),{data:{labels:MN,datasets:[
+      {type:"bar",label:"Days worked out",data:WK,backgroundColor:css("--accent"),borderRadius:4,yAxisID:"y"},
+      {type:"line",label:"Average weight (kg)",data:MN.map(function(n,i){return rows[i]?+rows[i].avg.toFixed(2):null}),borderColor:css("--accent2"),backgroundColor:css("--accent2"),borderWidth:3,pointRadius:4,tension:.25,yAxisID:"y2"}]},
+      options:{responsive:true,maintainAspectRatio:false,interaction:{mode:"index",intersect:false},plugins:{legend:{labels:{color:css("--text")}}},
+      scales:{x:{ticks:tick(),grid:grid()},
+        y:{min:0,max:31,title:{display:true,text:"days",color:css("--muted")},ticks:tick(),grid:grid()},
+        y2:{position:"right",title:{display:true,text:"kg",color:css("--muted")},ticks:tick(),grid:{display:false}}}}});
+  }
+  /* Health facts */
+  (function(){
+    var ch=rows.filter(function(r){return r.s!=null}).map(function(r){return{n:r.n,c:r.e-r.s,s:r.s,e:r.e}});
+    var best=ch.reduce(function(a,b){return b.c<a.c?b:a}),worst=ch.reduce(function(a,b){return b.c>a.c?b:a});
+    var loss=ch.filter(function(x){return x.c<0}).length,gain=ch.filter(function(x){return x.c>0}).length,flat=ch.length-loss-gain;
+    var low=D.daily.reduce(function(a,b){return b[2]<a[2]?b:a}),lowAvg=rows.reduce(function(a,b){return b.avg<a.avg?b:a});
+    var bw=0;WK.forEach(function(v,i){if(v!=null&&v>WK[bw])bw=i});
+    function sg(v){return (v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(2)}
+    var items=[
+      ["🏆","Best weight-loss month",best.n+": "+sg(best.c)+" kg","From "+best.s+" to "+best.e+" kg over the month."],
+      ["📈","Toughest month",worst.n+": "+sg(worst.c)+" kg","From "+worst.s+" to "+worst.e+" kg over the month."],
+      ["⚖️","Loss, gain, flat",loss+" months down · "+gain+" up · "+flat+" flat","Counted across the "+ch.length+" months with a start and end."],
+      ["📉","Lowest monthly average",lowAvg.n+": "+lowAvg.avg.toFixed(2)+" kg","The lightest month on average so far."],
+      ["🔻","Lowest single reading",low[2].toFixed(2)+" kg on "+lab(doy(low[0],low[1])),low[3]?"Handwriting was hard to read here, so treat it with care.":"Lowest of all the daily entries."],
+      ["🏋️","Most workout days",MN[bw]+": "+WK[bw]+" days","About "+Math.round(WK[bw]/DIM[bw]*100)+"% of the month."]
+    ];
+    document.getElementById("hf-list").innerHTML=items.map(function(x){return '<div class="hf-item"><b>'+x[0]+' '+x[1]+'</b>'+x[2]+'<p>'+x[3]+'</p></div>'}).join("");
+  })();
+  window.cmHealthShow=function(id){if(id=="health-weight")drawWeight();if(id=="health-workout")drawWorkout()};
+  var ready=function(){setView(view)};
+  if(window.Chart)ready();
+})();
+</script>
+<script>
+(function(){
+  var boxes=document.querySelectorAll('#road input'),saved={};
+  try{saved=JSON.parse(localStorage.getItem('cm-road')||'{}')}catch(e){}
+  boxes.forEach(function(b){
+    b.checked=!!saved[b.dataset.k];
+    b.addEventListener('change',function(){
+      saved[b.dataset.k]=b.checked;
+      try{localStorage.setItem('cm-road',JSON.stringify(saved))}catch(e){}
+    });
+  });
+})();
+(function(){
+  document.querySelectorAll('[data-days]').forEach(function(el){
+    var d=Math.ceil((new Date(el.dataset.days+'T00:00:00')-new Date())/864e5);
+    el.textContent=d>0?'in '+d+' days':(d===0?'today':(el.dataset.past||'passed'));
+  });
+  document.querySelectorAll('a.ics').forEach(function(a){
+    var al=function(t,m){return 'BEGIN:VALARM\r\nACTION:DISPLAY\r\nDESCRIPTION:'+a.dataset.t+'\r\nTRIGGER:-P'+m+'\r\nEND:VALARM\r\n'};
+    var s='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Roadmap//EN\r\nBEGIN:VEVENT\r\nUID:'+a.dataset.s+'@roadmap\r\nDTSTAMP:20261115T000000Z\r\nDTSTART;VALUE=DATE:'+a.dataset.s+'\r\nDTEND;VALUE=DATE:'+a.dataset.e+'\r\nSUMMARY:'+a.dataset.t+'\r\nLOCATION:'+a.dataset.l+'\r\n'+al(0,'7D')+al(0,'1D')+'END:VEVENT\r\nEND:VCALENDAR';
+    a.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(s);
+    a.setAttribute('download',a.dataset.s+'.ics');
+  });
+})();
+
+(function(){
+  var order={gaming:["roadmap","model","automation","progress","stats"],ai:["people","events","questions","learn","books"],health:["weight","workout","challenges"]};
+  var names={roadmap:"Roadmap",model:"Operating model",automation:"Automation",progress:"Progress tracker",stats:"Stats",people:"People",events:"Events",questions:"Questions",learn:"Things to learn",books:"Books",weight:"Weight tracker",workout:"Workout per month",challenges:"90-day challenges"};
+  var foot={gaming:"YouTube stats come from the YouTube Data API v3; the social snapshot is from your latest activity screenshot. Roadmap checkboxes, your API key and the last fetched stats are saved in this browser only.",ai:"AI Governance news was gathered on 15 Nov 2026 from the sources named in each card. Company claims (Sabi, MetAI) are not independently verified.",health:"Weights and workout days were read from handwritten notes, so some readings are uncertain. Challenge check-ins are saved in this browser only."};
+  var last={};
+  document.querySelectorAll(".panel").forEach(function(p){
+    var id=p.id.slice(2),m=id.split("-")[0],k=id.slice(m.length+1),i=order[m].indexOf(k),h="";
+    if(i>0)h+='<a href="#'+m+"-"+order[m][i-1]+'">← '+names[order[m][i-1]]+"</a>";
+    if(i<order[m].length-1)h+='<a href="#'+m+"-"+order[m][i+1]+'">'+names[order[m][i+1]]+" →</a>";
+    var d=document.createElement("div");d.className="pager";d.innerHTML=h;p.appendChild(d);
+  });
+  function route(){
+    var id=location.hash.slice(1),m=id.split("-")[0];
+    if(!order[m]||order[m].indexOf(id.slice(m.length+1))<0){m="gaming";id="gaming-roadmap";}
+    last[m]=id;document.body.dataset.main=m;
+    document.querySelectorAll(".panel").forEach(function(p){p.classList.toggle("on",p.id==="v-"+id)});
+    document.querySelectorAll(".main a").forEach(function(a){
+      var mm=a.dataset.m;a.classList.toggle("on",mm===m);a.setAttribute("href","#"+(last[mm]||mm+"-"+order[mm][0]));
+    });
+    document.querySelectorAll(".subnav").forEach(function(s){
+      var on=s.dataset.m===m;s.classList.toggle("on",on);
+      s.querySelectorAll("a").forEach(function(a){
+        var cur=a.getAttribute("href")==="#"+id;a.classList.toggle("on",cur);
+        if(on&&cur)s.scrollLeft=a.offsetLeft-24;
+      });
+    });
+    document.getElementById("foot").textContent=foot[m];
+    if(window.cmHealthShow)window.cmHealthShow(id);
+    window.scrollTo(0,0);
+  }
+  window.addEventListener("hashchange",route);route();
+  var gd=document.getElementById("gtad");if(gd&&window.matchMedia)gd.open=matchMedia("(min-width:900px)").matches;
+})();
+</script>
+<script>
+(function(){
+  /* YouTube Data API v3 plugin. Optional defaults; the Settings box overrides them. */
+  var DEFAULT_CHANNEL="@ComradeMonk";   // handle (@name) or channel ID (UC...)
+  var DEFAULT_KEY="";                   // leave empty and paste the key in Settings instead
+  var VIDEOS=10, API="https://www.googleapis.com/youtube/v3/", CK="cm-yt-cfg", DK="cm-yt-data";
+  var $=function(id){return document.getElementById(id)};
+  if(!$("yt"))return;
+  function load(k){try{return JSON.parse(localStorage.getItem(k)||"null")}catch(e){return null}}
+  function store(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  var cfg=load(CK)||{};
+  function key(){return cfg.key||DEFAULT_KEY}
+  function chan(){return cfg.chan||DEFAULT_CHANNEL}
+  function fmt(n){n=+n||0;return n.toLocaleString("en-IN")}
+  function short(n){n=+n||0;return n>=1e7?(n/1e7).toFixed(1)+"Cr":n>=1e5?(n/1e5).toFixed(1)+"L":n>=1e3?(n/1e3).toFixed(1)+"K":String(n)}
+  function dur(iso){var m=/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(iso||"")||[],h=+m[1]||0,mi=+m[2]||0,se=+m[3]||0;
+    return h?h+":"+String(mi).padStart(2,"0")+":"+String(se).padStart(2,"0"):mi+":"+String(se).padStart(2,"0")}
+  function ago(t){var m=Math.round((Date.now()-t)/6e4);return m<1?"just now":m<60?m+" min ago":m<1440?Math.round(m/60)+" h ago":Math.round(m/1440)+" d ago"}
+  function msg(t,err){var e=$("yt-msg");e.textContent=t||"";e.className="yt-msg"+(err?" err":"")}
+  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+
+  function api(path,params){
+    params.key=key();
+    var q=Object.keys(params).map(function(k){return k+"="+encodeURIComponent(params[k])}).join("&");
+    return fetch(API+path+"?"+q).then(function(r){
+      return r.json().then(function(j){
+        if(!r.ok){var m=(j&&j.error&&j.error.message)||("HTTP "+r.status);
+          var reason=j&&j.error&&j.error.errors&&j.error.errors[0]&&j.error.errors[0].reason;
+          var e=new Error(m);e.reason=reason;throw e}
+        return j;
+      });
+    });
+  }
+  function friendly(e){
+    var r=e.reason||"";
+    if(r==="quotaExceeded")return "Daily YouTube API quota is used up. It resets at midnight Pacific time.";
+    if(r==="keyInvalid"||/API key not valid/i.test(e.message))return "The API key was rejected. Check it in Settings.";
+    if(r==="ipRefererBlocked"||/referer/i.test(e.message))return "The key’s website restriction blocks this page. Add this page’s address to the key’s allowed referrers.";
+    if(r==="accessNotConfigured"||/has not been used|disabled/i.test(e.message))return "Turn on YouTube Data API v3 for this key’s Google Cloud project.";
+    if(e instanceof TypeError)return "Could not reach YouTube. Check your connection, or whether this page is allowed to call other sites (published Claude pages are not).";
+    return e.message;
+  }
+
+  function fetchAll(){
+    var h=chan().trim(),p={part:"snippet,statistics,contentDetails"};
+    if(/^UC[\w-]{20,}$/.test(h))p.id=h;else p.forHandle=h.charAt(0)==="@"?h:"@"+h;
+    return api("channels",p).then(function(j){
+      if(!j.items||!j.items.length)throw new Error("No channel found for "+h+".");
+      var c=j.items[0],up=c.contentDetails.relatedPlaylists.uploads;
+      return api("playlistItems",{part:"contentDetails",playlistId:up,maxResults:VIDEOS}).then(function(pl){
+        var ids=(pl.items||[]).map(function(i){return i.contentDetails.videoId}).join(",");
+        if(!ids)return {c:c,v:[]};
+        return api("videos",{part:"snippet,statistics,contentDetails",id:ids}).then(function(vj){return {c:c,v:vj.items||[]}});
+      });
+    }).then(function(d){
+      var c=d.c,st=c.statistics||{};
+      return {at:Date.now(),
+        ch:{title:c.snippet.title,handle:c.snippet.customUrl||"",id:c.id,img:(c.snippet.thumbnails.default||{}).url||"",
+          subs:st.hiddenSubscriberCount?null:+st.subscriberCount,views:+st.viewCount||0,videos:+st.videoCount||0},
+        v:d.v.map(function(x){var s=x.statistics||{};return {id:x.id,t:x.snippet.title,at:x.snippet.publishedAt,
+          img:((x.snippet.thumbnails||{}).medium||(x.snippet.thumbnails||{}).default||{}).url||"",
+          views:+s.viewCount||0,likes:+s.likeCount||0,com:+s.commentCount||0,d:x.contentDetails.duration}})};
+    });
+  }
+
+  function stat(n,label,sub){var d=el("div","card stat");d.appendChild(el("div","d",label));d.appendChild(el("div","n",n));if(sub)d.appendChild(el("div","d flat",sub));return d}
+  function render(d){
+    var o=$("yt-out");o.textContent="";
+    if(!d)return;
+    var ch=d.ch,v=d.v,head=el("div","yt-ch");
+    if(ch.img){var im=el("img");im.src=ch.img;im.alt="";im.referrerPolicy="no-referrer";head.appendChild(im)}
+    var w=el("div");w.appendChild(el("b",null,ch.title));w.appendChild(el("span",null,ch.handle||ch.id));head.appendChild(w);o.appendChild(head);
+    var g=el("div","grid");g.style.marginTop="10px";
+    g.appendChild(stat(ch.subs==null?"Hidden":fmt(ch.subs),"Subscribers"));
+    g.appendChild(stat(fmt(ch.views),"Total views"));
+    g.appendChild(stat(fmt(ch.videos),"Videos"));
+    var tot=v.reduce(function(a,x){return a+x.views},0);
+    g.appendChild(stat(v.length?fmt(Math.round(tot/v.length)):"0","Avg views, last "+v.length,"Across your latest uploads"));
+    o.appendChild(g);
+    if(!v.length)return;
+    var ins=el("ul","yt-ins"),top=v.slice().sort(function(a,b){return b.views-a.views})[0];
+    var likes=v.reduce(function(a,x){return a+x.likes},0),com=v.reduce(function(a,x){return a+x.com},0);
+    ins.appendChild(el("li",null,"Top recent video: “"+top.t+"” with "+fmt(top.views)+" views."));
+    if(tot)ins.appendChild(el("li",null,"Engagement on recent uploads: "+((likes+com)/tot*100).toFixed(1)+"% (likes and comments per view)."));
+    if(v.length>1){
+      var ts=v.map(function(x){return Date.parse(x.at)}).sort(function(a,b){return b-a}),gap=(ts[0]-ts[ts.length-1])/864e5/(ts.length-1);
+      ins.appendChild(el("li",null,"Upload pace: about one video every "+gap.toFixed(1)+" days."));
+      var half=Math.floor(v.length/2),byDate=v.slice().sort(function(a,b){return Date.parse(b.at)-Date.parse(a.at)});
+      if(half>=2){var avg=function(a){return a.reduce(function(s,x){return s+x.views},0)/a.length},nw=avg(byDate.slice(0,half)),ol=avg(byDate.slice(-half));
+        if(ol>0){var ch2=(nw-ol)/ol*100;ins.appendChild(el("li",null,"Newest "+half+" videos average "+fmt(Math.round(nw))+" views, "+(ch2>=0?"up ":"down ")+Math.abs(ch2).toFixed(0)+"% against the "+half+" before them (newer videos have had less time to collect views)."))}}
+    }
+    o.appendChild(ins);
+    o.appendChild(el("h4","yt-sec","Latest uploads"));
+    var mx=Math.max.apply(null,v.map(function(x){return x.views}))||1;
+    v.forEach(function(x){
+      var r=el("div","yt-vid");
+      var im=el("img");im.src=x.img;im.alt="";im.loading="lazy";im.referrerPolicy="no-referrer";r.appendChild(im);
+      var b=el("div"),a=el("a",null,x.t);a.href="https://www.youtube.com/watch?v="+encodeURIComponent(x.id);a.target="_blank";a.rel="noopener";b.appendChild(a);
+      b.appendChild(el("small",null,new Date(x.at).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})+" · "+dur(x.d)+" · "+short(x.views)+" views · "+short(x.likes)+" likes · "+short(x.com)+" comments"));
+      var bar=el("div","yt-bar"),i=el("i");i.style.width=Math.max(2,x.views/mx*100)+"%";bar.appendChild(i);b.appendChild(bar);
+      r.appendChild(b);o.appendChild(r);
+    });
+  }
+  function status(d){
+    $("yt-status").textContent=d?"Updated "+ago(d.at)+" · "+new Date(d.at).toLocaleString("en-IN",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):
+      (key()?"Ready. Press Refresh to fetch.":"Not connected yet. Add your API key and channel to start.");
+  }
+
+  var busy=false,data=load(DK);
+  function refresh(){
+    if(busy)return;
+    if(!key()){$("yt-cfg").hidden=false;$("yt-gear").setAttribute("aria-expanded","true");msg("Add your YouTube API key first.",true);$("yt-key").focus();return}
+    busy=true;$("yt-refresh").disabled=true;$("yt-ico").className="yt-spin";msg("Fetching from YouTube…");
+    fetchAll().then(function(d){data=d;store(DK,d);render(d);status(d);msg("")})
+      .catch(function(e){msg(friendly(e)+(data?" Showing the last saved data.":""),true)})
+      .then(function(){busy=false;$("yt-refresh").disabled=false;$("yt-ico").className=""});
+  }
+  $("yt-refresh").addEventListener("click",refresh);
+  $("yt-gear").addEventListener("click",function(){var h=$("yt-cfg").hidden;$("yt-cfg").hidden=!h;this.setAttribute("aria-expanded",h?"true":"false")});
+  $("yt-save").addEventListener("click",function(){
+    cfg={key:$("yt-key").value.trim(),chan:$("yt-chan").value.trim()};store(CK,cfg);
+    if(data&&data.ch&&chan()!==cfg.chan){data=null;try{localStorage.removeItem(DK)}catch(e){}render(null)}
+    $("yt-cfg").hidden=true;$("yt-gear").setAttribute("aria-expanded","false");refresh();
+  });
+  $("yt-clear").addEventListener("click",function(){
+    cfg={};data=null;try{localStorage.removeItem(CK);localStorage.removeItem(DK)}catch(e){}
+    $("yt-key").value="";$("yt-chan").value=DEFAULT_CHANNEL;render(null);status(null);msg("Key and saved data removed from this browser.");
+  });
+  $("yt-key").value=cfg.key||"";$("yt-chan").value=chan();
+  render(data);status(data);
+})();
+</script>
+</body>
+</html>
